@@ -1,35 +1,21 @@
-# Filefeed React Boilerplate
+# FileFeed importer starter
 
-Ultra-minimal React starter showing how to add the Filefeed importer in minutes.
+A small React app with [@filefeed/react](https://www.npmjs.com/package/@filefeed/react) set up. Import a CSV or Excel file and see the validated rows.
 
-## Quickstart
-
-1) Install dependencies
 ```bash
+git clone https://github.com/filefeed/create-filefeed-react.git
+cd create-filefeed-react
 npm install
+npm run dev
 ```
 
-2) Start the dev server
-```bash
-npm start
-```
+Open the address it prints, press **Import contacts** and drop `public/getting-started.csv`.
 
-3) Try the importer
-- Click "Open Importer" and drop `getting-started.csv`.
-- You can also use the "Download sample CSV" link in the UI.
+## Make it yours
 
-## Where to customize
+Everything is in `src/ContactImporter.tsx`:
 
-- Edit fields in `src/FilefeedImporter.tsx` (`sheetConfig.fields`).
-- Handle submission in `onSubmit` of `FilefeedSheet`.
+- `config.fields` lists the columns you want and their rules.
+- `onSubmit` receives the rows, typed from those fields. Send them to your API there.
 
-## Minimal usage
-
-```tsx
-// src/App.tsx
-import FilefeedImporter from './FilefeedImporter';
-
-export default function App() {
-  return <FilefeedImporter />;
-}
-```
+Read more in the [documentation](https://docs.filefeed.io/embedded-importers/react-sdk).
