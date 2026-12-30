@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #021526;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 64px 20px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.actions button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #021526;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.actions a {
+  color: inherit;
+}
+
+main table {
+  width: 100%;
+  margin-top: 32px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+main th,
+main td {
+  padding: 8px;
+  border-bottom: 1px solid #e3e8ec;
+  text-align: left;
+}
